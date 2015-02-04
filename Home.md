@@ -1,8 +1,10 @@
-REGISTRO GENERALE
+# # REGISTRO GENERALE
 
 N. 112
 
 DEL 28/01/2015
+
+![](http://host212-252-static.113-81-b.business.telecomitalia.it/img/content/content_158.jpg)
 
 COMUNE DI CORATO
 
