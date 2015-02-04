@@ -25,11 +25,11 @@ BA STP 0015141 DEL 30/10/2013 CL.34.18.06/28.11
 
 IL DIRIGENTE
 
-Visto l’art. 107 del Decreto Legislativo 18 agosto 2000 n. 267 che attribuisce 
+# **Visto l’art. 107 del Decreto Legislativo 18 agosto 2000 n. 267 che attribuisce **
 
-ai Dirigenti l’esclusiva competenza in ordine alla gestione amministrativa, finanziaria e 
+# **ai Dirigenti l’esclusiva competenza in ordine alla gestione amministrativa, finanziaria e **
 
-tecnica e agli sviluppi organizzativi dell’Ente;
+# **tecnica e agli sviluppi organizzativi dell’Ente;**
 
 Visto che in conformità a quanto disposto dall’art.50, comma 10, del Decreto 
 
